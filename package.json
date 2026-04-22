@@ -1,0 +1,17 @@
+{
+  "name": "funnyapi",
+  "version": "1.0.0",
+  "description": "an api with funny sentences",
+  "license": "ISC",
+  "author": "Book",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.3.3"
+  }
+}
